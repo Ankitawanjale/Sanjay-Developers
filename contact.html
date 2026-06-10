@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:70px;align-items:start}
+.contact-info-block{display:flex;flex-direction:column;gap:28px}
+.contact-detail-card{display:flex;align-items:flex-start;gap:18px;padding:24px;background:var(--off-white);border-left:3px solid var(--gold);transition:box-shadow 0.3s}
+.contact-detail-card:hover{box-shadow:var(--shadow)}
+.cd-icon{width:44px;height:44px;background:var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.cd-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;display:block}
+.cd-value{font-size:14px;color:var(--dark);line-height:1.7;font-weight:400}
+.cd-value a{color:var(--dark);transition:color 0.3s}
+.cd-value a:hover{color:var(--gold)}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.hour-item{padding:14px 16px;background:var(--white);border:1px solid var(--light-gray);text-align:center}
+.hour-day{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.hour-time{font-size:13px;color:var(--dark);font-weight:500}
+.contact-form-box{background:var(--white);border:1px solid var(--light-gray);padding:48px;box-shadow:var(--shadow)}
+.contact-form-box h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:400;color:var(--dark);margin-bottom:8px}
+.contact-form-box p{font-size:13px;color:var(--mid-gray);margin-bottom:32px}
+.map-placeholder{width:100%;height:320px;background:var(--off-white);border:1px solid var(--light-gray);display:flex;align-items:center;justify-content:center;margin-top:50px;position:relative;overflow:hidden}
+.map-placeholder iframe{width:100%;height:100%;border:none}
+@media(max-width:900px){.contact-layout{grid-template-columns:1fr}.contact-form-box{padding:28px}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">Contact Us</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Connect</div>
+      <h1 class="page-hero-title">Let's Find Your<br><em>Dream Home</em> Together</h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">Contact Us</span></div>
+    </div>
+    <div class="right-badge"><a href="tel:+918698905828">Call Now</a><div class="badge-divider"></div><a href="project.html">Projects</a></div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <div class="section">
+    <div class="contact-layout">
+      <!-- INFO -->
+      <div class="reveal">
+        <div class="eyebrow">Reach Us</div>
+        <h2 class="section-title">We'd Love to <em>Hear From You</em></h2>
+        <div class="gold-divider"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+        <div class="contact-info-block">
+          <div class="contact-detail-card">
+            <div class="cd-icon">📍</div>
+            <div><span class="cd-label">Head Office</span><div class="cd-value">101, Vijaydurg, 115C,<br>Prabhat Road, Erandwane, Pune – 411004</div></div>
+          </div>
+          <div class="contact-detail-card">
+            <div class="cd-icon">📞</div>
+            <div><span class="cd-label">Sales Enquiry</span><div class="cd-value"><a href="tel:+918698905828">+91 86989 05828</a><br><a href="tel:+919545094355">+91 95450 94355</a></div></div>
+          </div>
+          <div class="contact-detail-card">
+            <div class="cd-icon">🏢</div>
+            <div><span class="cd-label">Office Line</span><div class="cd-value"><a href="tel:+919545086422">+91 95450 86422</a></div></div>
+          </div>
+          <div class="contact-detail-card">
+            <div class="cd-icon">✉️</div>
+            <div><span class="cd-label">Email</span><div class="cd-value"><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></div></div>
+          </div>
+        </div>
+
+        <div style="margin-top:36px">
+          <div class="eyebrow" style="margin-bottom:16px">Office Hours</div>
+          <div class="hours-grid">
+            <div class="hour-item"><div class="hour-day">Monday – Friday</div><div class="hour-time">10:00 AM – 7:00 PM</div></div>
+            <div class="hour-item"><div class="hour-day">Saturday</div><div class="hour-time">10:00 AM – 6:00 PM</div></div>
+            <div class="hour-item"><div class="hour-day">Sunday</div><div class="hour-time">11:00 AM – 4:00 PM</div></div>
+            <div class="hour-item" style="background:var(--gold);border-color:var(--gold)"><div class="hour-day" style="color:rgba(255,255,255,0.8)">Public Holidays</div><div class="hour-time" style="color:#fff">By Appointment</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-box reveal d2">
+        <h3>Send Us a Message</h3>
+        <p>Our team will get back to you within 24 hours.</p>
+        <div class="form-grid">
+          <div class="field"><input type="text" placeholder=" " id="cn"><label for="cn">Full Name</label></div>
+          <div class="field"><input type="email" placeholder=" " id="ce"><label for="ce">Email Address</label></div>
+          <div class="field"><input type="tel" placeholder=" " id="cp"><label for="cp">Mobile Number</label></div>
+          <div class="field">
+            <select id="ci"><option value="">Select Interest</option><option>Residential Property</option><option>Redevelopment</option><option>Commercial Space</option><option>Site Visit</option><option>General Enquiry</option></select>
+            <label for="ci">I'm Interested In</label>
+          </div>
+          <div class="field">
+            <select id="cb"><option value="">Select Budget</option><option>Under ₹50 Lakhs</option><option>₹50L – ₹1 Crore</option><option>₹1Cr – ₹2 Crore</option><option>₹2Cr – ₹5 Crore</option><option>₹5 Crore+</option></select>
+            <label for="cb">Budget Range</label>
+          </div>
+          <div class="field"><input type="text" placeholder=" " id="cpr"><label for="cpr">Preferred Project / Location</label></div>
+          <div class="field form-full"><textarea placeholder=" " id="cm"></textarea><label for="cm">Your Message</label></div>
+        </div>
+        <button class="btn btn-gold" style="margin-top:28px;width:100%" onclick="this.innerHTML='✓ Message Sent! We will contact you shortly.'"><span>Send Enquiry</span></button>
+        <p style="margin-top:16px;font-size:11px;color:var(--mid-gray);text-align:center">By submitting, you agree to our Privacy Policy and consent to being contacted.</p>
+      </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-placeholder reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0!2d73.8385!3d18.5089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMwJzMyLjAiTiA3M8KwNTAnMTguNiJF!5e0!3m2!1sen!2sin!4v1620000000000" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <!-- CTA BAND -->
+  <div style="background:var(--gold);padding:60px 80px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;">
+    <div>
+      <div style="font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:10px">Ready to Begin?</div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,40px);font-weight:300;color:#fff">Schedule a Site Visit Today</h3>
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a href="tel:+918698905828" class="btn btn-dark" style="background:#fff;color:var(--gold-dark)"><span>📞 Call Now</span></a>
+      <a href="https://wa.me/919175158543" target="_blank" class="btn" style="background:rgba(255,255,255,0.2);color:#fff;border:1.5px solid rgba(255,255,255,0.5)"><span>💬 WhatsApp</span></a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li><li><a href="project.html">Clover</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="#">Prabhat Road, Pune</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

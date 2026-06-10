@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.timeline { margin-top: 60px; position: relative; padding-left: 40px; }
+.timeline::before { content:''; position:absolute; left:0; top:0; bottom:0; width:2px; background:linear-gradient(to bottom, var(--gold), var(--gold-pale)); }
+.tl-item { position:relative; margin-bottom:50px; }
+.tl-item::before { content:''; position:absolute; left:-46px; top:6px; width:12px; height:12px; background:var(--gold); transform:rotate(45deg); }
+.tl-year { font-family:'Cinzel',serif; font-size:13px; letter-spacing:2px; color:var(--gold); margin-bottom:8px; }
+.tl-title { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:500; color:var(--dark); margin-bottom:8px; }
+.tl-desc { font-size:13px; color:var(--dark-gray); line-height:1.7; font-weight:300; max-width:520px; }
+.team-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:50px; }
+.team-card { text-align:center; }
+.team-photo { width:100%; aspect-ratio:1; object-fit:cover; margin-bottom:20px; filter:grayscale(20%); transition:filter 0.4s; }
+.team-card:hover .team-photo { filter:grayscale(0%); }
+.team-name { font-family:'Cormorant Garamond',serif; font-size:20px; color:var(--dark); }
+.team-role { font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--gold); margin-top:4px; }
+.values-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-top:50px; }
+.value-box { background:var(--off-white); padding:36px 28px; text-align:center; border-bottom:3px solid transparent; transition:border-color 0.3s, box-shadow 0.3s, transform 0.3s; }
+.value-box:hover { border-color:var(--gold); box-shadow:var(--shadow); transform:translateY(-4px); }
+.value-icon { font-size:32px; margin-bottom:14px; }
+.value-name { font-family:'Cormorant Garamond',serif; font-size:20px; color:var(--dark); margin-bottom:8px; }
+.value-desc { font-size:12px; color:var(--mid-gray); line-height:1.6; font-weight:300; }
+@media(max-width:900px){.team-grid,.values-grid{grid-template-columns:repeat(2,1fr)}.timeline{padding-left:24px}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">About Us</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <!-- HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Our Story</div>
+      <h1 class="page-hero-title">35 Years of <em>Crafting</em><br>Landmarks</h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">About Us</span></div>
+    </div>
+    <div class="right-badge"><a href="contact.html">Enquire Now</a><div class="badge-divider"></div><a href="project.html">Our Projects</a></div>
+  </div>
+
+  <!-- ABOUT INTRO -->
+  <div class="section two-col">
+    <div class="visual-stack reveal">
+      <img class="img-main" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Office">
+      <img class="img-accent" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Building">
+      <div class="badge-sq"><strong>1990</strong><span>Founded</span></div>
+    </div>
+    <div class="reveal d2">
+      <div class="eyebrow">Our Foundation</div>
+      <h2 class="section-title">Passion transformed into <em>architectural excellence</em></h2>
+      <div class="gold-divider"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+      <p class="section-body">Founded in 1990 by visionary builder Pandit Javdekar, the company began with a single dream — to create homes that honour the Marathi tradition while embracing modernity. Over three decades, we have grown into one of Pune's most respected real estate developers.</p>
+      <p class="section-body" style="margin-top:14px;">Our True Sense Homes philosophy means every home is a sanctuary — where nature, quality, and community coexist harmoniously.</p>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num" data-target="80" data-suffix="+">0+</span><span class="stat-lbl">Projects Delivered</span></div>
+    <div class="stat"><span class="stat-num" data-target="35" data-suffix="+">0+</span><span class="stat-lbl">Years of Legacy</span></div>
+    <div class="stat"><span class="stat-num" data-target="5000" data-suffix="+">0+</span><span class="stat-lbl">Happy Families</span></div>
+    <div class="stat"><span class="stat-num" data-target="12" data-suffix="+">0+</span><span class="stat-lbl">Awards Won</span></div>
+  </div>
+
+  <!-- VALUES -->
+  <div class="section" style="background:var(--white)">
+    <div class="eyebrow reveal">What We Stand For</div>
+    <h2 class="section-title reveal d1">Our Core <em>Values</em></h2>
+    <div class="values-grid">
+      <div class="value-box reveal d1"><div class="value-icon">🏛️</div><div class="value-name">Quality</div><p class="value-desc">Uncompromising construction standards with premium materials sourced from trusted suppliers.</p></div>
+      <div class="value-box reveal d2"><div class="value-icon">🌿</div><div class="value-name">Nature</div><p class="value-desc">Preserving and integrating the beauty of nature in every landscape and living space we design.</p></div>
+      <div class="value-box reveal d3"><div class="value-icon">🤝</div><div class="value-name">Trust</div><p class="value-desc">Transparent dealings, honest timelines, and complete integrity with every family we serve.</p></div>
+      <div class="value-box reveal d4"><div class="value-icon">💡</div><div class="value-name">Innovation</div><p class="value-desc">Embracing modern design and construction technologies to deliver future-ready homes.</p></div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="section" style="background:var(--off-white)">
+    <div class="eyebrow reveal">Our Journey</div>
+    <h2 class="section-title reveal d1">Three Decades of <em>Excellence</em></h2>
+    <div class="timeline">
+      <div class="tl-item reveal"><div class="tl-year">1990</div><div class="tl-title">The Beginning</div><p class="tl-desc">Founded in Pune with a vision to create homes that celebrate the Marathi culture and spirit.</p></div>
+      <div class="tl-item reveal d1"><div class="tl-year">2000</div><div class="tl-title">First Landmark Project</div><p class="tl-desc">Delivered our first landmark residential complex on Prabhat Road, setting a new benchmark for quality in Pune.</p></div>
+      <div class="tl-item reveal d2"><div class="tl-year">2010</div><div class="tl-title">True Sense Homes Philosophy</div><p class="tl-desc">Introduced the True Sense Homes concept — nature-integrated design that became our signature offering.</p></div>
+      <div class="tl-item reveal d3"><div class="tl-year">2018</div><div class="tl-title">Redevelopment Division</div><p class="tl-desc">Launched our specialised redevelopment wing, giving new life to ageing Pune societies with compassion and care.</p></div>
+      <div class="tl-item reveal d4"><div class="tl-year">2025</div><div class="tl-title">80+ Projects · 5000+ Families</div><p class="tl-desc">Today we proudly stand as one of Pune's trusted luxury developers with over 80 completed projects.</p></div>
+    </div>
+  </div>
+
+  <!-- QUOTE -->
+  <div class="quote-band reveal">
+    <p class="quote-text">"We do not merely build structures. We weave stories, dreams, and generations into every wall, every window, every home."</p>
+    <p class="quote-by">— Pandit Javdekar, Founder</p>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li><li><a href="project.html">Clover</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="contact.html">Get in Touch →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

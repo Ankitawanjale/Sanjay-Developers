@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infrastructure | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.infra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.infra-card{background:var(--white);border:1px solid var(--light-gray);overflow:hidden;transition:all 0.4s;cursor:pointer}
+.infra-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-6px)}
+.infra-card-img{overflow:hidden;aspect-ratio:16/9}
+.infra-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
+.infra-card:hover .infra-card-img img{transform:scale(1.07)}
+.infra-card-body{padding:28px}
+.infra-card-icon{font-size:28px;margin-bottom:12px}
+.infra-card-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--dark);margin-bottom:10px}
+.infra-card-text{font-size:13px;color:var(--mid-gray);line-height:1.7;font-weight:300}
+.tech-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px}
+.tech-box{border:1px solid var(--light-gray);padding:32px 24px;text-align:center;transition:all 0.3s;position:relative;overflow:hidden}
+.tech-box::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:transform 0.3s}
+.tech-box:hover::before{transform:scaleX(1)}
+.tech-box:hover{box-shadow:var(--shadow)}
+.tech-icon{font-size:36px;margin-bottom:14px}
+.tech-title{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:6px}
+.tech-desc{font-size:11px;color:var(--mid-gray);line-height:1.6}
+@media(max-width:900px){.infra-grid,.tech-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.infra-grid,.tech-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">Infrastructure</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Built to Last</div>
+      <h1 class="page-hero-title">World-Class <em>Infrastructure</em><br>in Every Project</h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">Infrastructure</span></div>
+    </div>
+    <div class="right-badge"><a href="contact.html">Enquire Now</a><div class="badge-divider"></div><a href="project.html">Our Projects</a></div>
+  </div>
+
+  <div class="section">
+    <div class="eyebrow reveal">Our Infrastructure</div>
+    <h2 class="section-title reveal d1">Every Detail <em>Engineered</em> to Perfection</h2>
+    <p class="section-body reveal d2">At Pandit Javdekar, infrastructure is not an afterthought — it is the foundation of everything we build. From site planning to finishing, every element is engineered with precision, durability, and aesthetic harmony.</p>
+    <div class="infra-grid">
+      <div class="infra-card reveal d1">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Structure"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">🏗️</div><div class="infra-card-title">RCC Framed Structure</div><p class="infra-card-text">Earthquake-resistant RCC frame construction with premium grade cement and TMT steel reinforcement.</p></div>
+      </div>
+      <div class="infra-card reveal d2">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80" alt="Landscaping"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">🌿</div><div class="infra-card-title">Landscape Architecture</div><p class="infra-card-text">Professionally designed green spaces, water features, and native plantings that create serene environments.</p></div>
+      </div>
+      <div class="infra-card reveal d3">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Amenities"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">🏊</div><div class="infra-card-title">Premium Amenities</div><p class="infra-card-text">Swimming pool, fully equipped gymnasium, clubhouse, co-working spaces, and children's play areas.</p></div>
+      </div>
+      <div class="infra-card reveal d1">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1600607687644-c7171b46d838?w=700&q=80" alt="Interior"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">🎨</div><div class="infra-card-title">Premium Interiors</div><p class="infra-card-text">Imported marble flooring, modular kitchen provisions, premium bathroom fittings by reputed brands.</p></div>
+      </div>
+      <div class="infra-card reveal d2">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=700&q=80" alt="Smart Home"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">🔐</div><div class="infra-card-title">Smart Security</div><p class="infra-card-text">CCTV surveillance, video door phones, access card entry, and 24×7 professional security staff.</p></div>
+      </div>
+      <div class="infra-card reveal d3">
+        <div class="infra-card-img"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=700&q=80" alt="Green Energy"></div>
+        <div class="infra-card-body"><div class="infra-card-icon">☀️</div><div class="infra-card-title">Green Energy</div><p class="infra-card-text">Solar panels for common area lighting, rainwater harvesting, and waste management systems.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TECH -->
+  <div class="section" style="background:var(--off-white)">
+    <div class="eyebrow reveal">Technology</div>
+    <h2 class="section-title reveal d1">Building with <em>Future-Ready</em> Technology</h2>
+    <div class="tech-row">
+      <div class="tech-box reveal d1"><div class="tech-icon">📐</div><div class="tech-title">BIM Design</div><p class="tech-desc">Building Information Modelling for precision in every structural element.</p></div>
+      <div class="tech-box reveal d2"><div class="tech-icon">🌊</div><div class="tech-title">STP Plant</div><p class="tech-desc">Sewage treatment plant for water recycling and eco-responsible living.</p></div>
+      <div class="tech-box reveal d3"><div class="tech-icon">⚡</div><div class="tech-title">EV Charging</div><p class="tech-desc">EV charging points in every parking bay for future-ready mobility.</p></div>
+      <div class="tech-box reveal d4"><div class="tech-icon">🌱</div><div class="tech-title">IGBC Green</div><p class="tech-desc">Projects designed to IGBC Green Home certification standards.</p></div>
+    </div>
+  </div>
+
+  <div class="quote-band reveal">
+    <p class="quote-text">"Great infrastructure is invisible — it simply works, beautifully and reliably, every single day for generations."</p>
+    <p class="quote-by">— Pandit Javdekar</p>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="contact.html">Get in Touch →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.blog-layout{display:grid;grid-template-columns:2fr 1fr;gap:50px;margin-top:50px;align-items:start}
+.blog-featured{position:relative;overflow:hidden;cursor:pointer;background:var(--dark);aspect-ratio:16/8;margin-bottom:40px}
+.blog-featured img{width:100%;height:100%;object-fit:cover;opacity:0.7;transition:all 0.6s}
+.blog-featured:hover img{transform:scale(1.04);opacity:0.6}
+.blog-featured-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85) 0%,transparent 55%)}
+.blog-featured-info{position:absolute;bottom:0;left:0;right:0;padding:40px}
+.blog-featured-tag{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px;display:block}
+.blog-featured-title{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,36px);font-weight:400;color:#fff;margin-bottom:12px;line-height:1.25}
+.blog-featured-meta{font-size:11px;color:rgba(255,255,255,0.5);letter-spacing:1px}
+.blog-grid{display:flex;flex-direction:column;gap:28px}
+.blog-card{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:start;cursor:pointer;transition:all 0.3s;padding:16px;border:1px solid transparent}
+.blog-card:hover{border-color:var(--light-gray);box-shadow:var(--shadow)}
+.blog-card-img{overflow:hidden;aspect-ratio:4/3}
+.blog-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.blog-card:hover .blog-card-img img{transform:scale(1.08)}
+.blog-card-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;display:block}
+.blog-card-title{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:500;color:var(--dark);line-height:1.3;margin-bottom:6px}
+.blog-card-meta{font-size:10px;color:var(--mid-gray);letter-spacing:1px}
+/* sidebar */
+.sidebar-widget{margin-bottom:40px}
+.sidebar-widget h3{font-family:'Cinzel',serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--dark);margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--gold)}
+.category-list{display:flex;flex-direction:column;gap:10px}
+.category-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--light-gray);font-size:13px;color:var(--dark-gray);cursor:pointer;transition:color 0.3s}
+.category-item:hover{color:var(--gold)}
+.cat-count{background:var(--gold-pale);color:var(--gold-dark);font-size:10px;padding:2px 8px;font-weight:600}
+.recent-post{display:flex;gap:12px;margin-bottom:16px;cursor:pointer;padding-bottom:16px;border-bottom:1px solid var(--light-gray)}
+.recent-thumb{width:60px;height:60px;flex-shrink:0;overflow:hidden}
+.recent-thumb img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s}
+.recent-post:hover .recent-thumb img{transform:scale(1.1)}
+.recent-title{font-size:13px;color:var(--dark);line-height:1.4;margin-bottom:4px;font-weight:500}
+.recent-date{font-size:10px;color:var(--mid-gray);letter-spacing:1px}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:8px}
+.tag-pill{padding:6px 14px;border:1px solid var(--light-gray);font-size:10px;letter-spacing:1px;color:var(--dark-gray);cursor:pointer;transition:all 0.3s}
+.tag-pill:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-pale)}
+@media(max-width:900px){.blog-layout{grid-template-columns:1fr}.blog-card{grid-template-columns:100px 1fr}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">Our Blog</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Insights</div>
+      <h1 class="page-hero-title">Stories, <em>Insights</em><br>& Real Estate Wisdom</h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">Blog</span></div>
+    </div>
+    <div class="right-badge"><a href="contact.html">Enquire Now</a><div class="badge-divider"></div><a href="project.html">Our Projects</a></div>
+  </div>
+
+  <div class="section">
+    <div class="blog-featured reveal">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=80" alt="Featured">
+      <div class="blog-featured-overlay"></div>
+      <div class="blog-featured-info">
+        <span class="blog-featured-tag">Featured · Real Estate Trends</span>
+        <h2 class="blog-featured-title">Why Pune Remains India's Most Sought-After Residential City in 2025</h2>
+        <div class="blog-featured-meta">By Pandit Javdekar Team &nbsp;·&nbsp; May 2025 &nbsp;·&nbsp; 6 min read</div>
+      </div>
+    </div>
+
+    <div class="blog-layout">
+      <div>
+        <div class="eyebrow reveal">Latest Articles</div>
+        <div class="blog-grid">
+          <div class="blog-card reveal d1">
+            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&q=80" alt="Blog"></div>
+            <div><span class="blog-card-tag">Redevelopment</span><div class="blog-card-title">How to Know if Your Society is Ready for Redevelopment</div><div class="blog-card-meta">April 2025 &nbsp;·&nbsp; 5 min read</div></div>
+          </div>
+          <div class="blog-card reveal d2">
+            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&q=80" alt="Blog"></div>
+            <div><span class="blog-card-tag">Home Buying</span><div class="blog-card-title">5 Things Every First-Time Home Buyer Must Know Before Signing</div><div class="blog-card-meta">March 2025 &nbsp;·&nbsp; 7 min read</div></div>
+          </div>
+          <div class="blog-card reveal d3">
+            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&q=80" alt="Blog"></div>
+            <div><span class="blog-card-tag">Design</span><div class="blog-card-title">True Sense Homes: Designing for Nature, Light & Community</div><div class="blog-card-meta">Feb 2025 &nbsp;·&nbsp; 4 min read</div></div>
+          </div>
+          <div class="blog-card reveal d1">
+            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400&q=80" alt="Blog"></div>
+            <div><span class="blog-card-tag">Sustainability</span><div class="blog-card-title">Why Green Buildings are the Future of Real Estate in India</div><div class="blog-card-meta">Jan 2025 &nbsp;·&nbsp; 5 min read</div></div>
+          </div>
+          <div class="blog-card reveal d2">
+            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&q=80" alt="Blog"></div>
+            <div><span class="blog-card-tag">Market Insight</span><div class="blog-card-title">Pune Real Estate: Top Micro-Markets to Watch in 2025</div><div class="blog-card-meta">Dec 2024 &nbsp;·&nbsp; 6 min read</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="reveal d2">
+        <div class="sidebar-widget">
+          <h3>Categories</h3>
+          <div class="category-list">
+            <div class="category-item">Real Estate Trends <span class="cat-count">12</span></div>
+            <div class="category-item">Home Buying Guide <span class="cat-count">8</span></div>
+            <div class="category-item">Redevelopment <span class="cat-count">6</span></div>
+            <div class="category-item">Design & Architecture <span class="cat-count">9</span></div>
+            <div class="category-item">Sustainability <span class="cat-count">5</span></div>
+            <div class="category-item">Market Insights <span class="cat-count">11</span></div>
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <h3>Recent Posts</h3>
+          <div class="recent-post"><div class="recent-thumb"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=100&q=80" alt=""></div><div><div class="recent-title">Why Pune Remains India's Best Residential City</div><div class="recent-date">May 2025</div></div></div>
+          <div class="recent-post"><div class="recent-thumb"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=100&q=80" alt=""></div><div><div class="recent-title">Is Your Society Ready for Redevelopment?</div><div class="recent-date">April 2025</div></div></div>
+          <div class="recent-post"><div class="recent-thumb"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=100&q=80" alt=""></div><div><div class="recent-title">5 Things Every Home Buyer Must Know</div><div class="recent-date">March 2025</div></div></div>
+        </div>
+        <div class="sidebar-widget">
+          <h3>Tags</h3>
+          <div class="tag-cloud">
+            <span class="tag-pill">Pune</span><span class="tag-pill">RERA</span><span class="tag-pill">Luxury</span><span class="tag-pill">2BHK</span><span class="tag-pill">3BHK</span><span class="tag-pill">Kothrud</span><span class="tag-pill">Bavdhan</span><span class="tag-pill">Green Homes</span><span class="tag-pill">Redevelopment</span><span class="tag-pill">Investment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="contact.html">Get in Touch →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

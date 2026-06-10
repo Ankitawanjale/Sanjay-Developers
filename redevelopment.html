@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redevelopment | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.process-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:60px;position:relative}
+.process-steps::before{content:'';position:absolute;top:36px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.step{text-align:center;padding:0 16px;position:relative}
+.step-num{width:72px;height:72px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:var(--gold);background:var(--white);position:relative;z-index:1;transition:all 0.3s}
+.step:hover .step-num{background:var(--gold);color:var(--white)}
+.step-title{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:8px;letter-spacing:0.5px}
+.step-desc{font-size:11px;color:var(--mid-gray);line-height:1.6}
+.benefit-list{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.benefit-item{display:flex;align-items:flex-start;gap:14px;padding:20px;background:var(--off-white);transition:box-shadow 0.3s}
+.benefit-item:hover{box-shadow:var(--shadow)}
+.benefit-icon{width:42px;height:42px;background:var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.benefit-title{font-size:13px;font-weight:600;color:var(--dark);margin-bottom:4px}
+.benefit-desc{font-size:12px;color:var(--mid-gray);line-height:1.6}
+.society-form{background:var(--off-white);padding:50px;max-width:700px;margin:50px auto 0}
+@media(max-width:900px){.process-steps{grid-template-columns:repeat(2,1fr)}.process-steps::before{display:none}.benefit-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">Redevelopment</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Expertise</div>
+      <h1 class="page-hero-title">Breathing New <em>Life</em><br>into Old Properties</h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">Redevelopment</span></div>
+    </div>
+    <div class="right-badge"><a href="contact.html">Enquire Now</a><div class="badge-divider"></div><a href="project.html">Our Projects</a></div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="section two-col">
+    <div class="reveal">
+      <div class="eyebrow">Why Redevelop?</div>
+      <h2 class="section-title">Transforming <em>Old Structures</em> into Modern Sanctuaries</h2>
+      <div class="gold-divider"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+      <p class="section-body">Our mission is to imbue old properties with refined elegance, intricately weaving quality, empathy, and superior service into each project's blueprint. We work closely with existing societies and residents to ensure a seamless, transparent, and rewarding redevelopment experience.</p>
+      <p class="section-body" style="margin-top:14px;">With over 35 years of expertise, Pandit Javdekar has redeveloped numerous societies across Pune with care, dignity, and exceptional results.</p>
+      <a href="contact.html" class="btn btn-gold" style="margin-top:36px"><span>Register Your Society</span></a>
+    </div>
+    <div class="visual-stack reveal d2">
+      <img class="img-main" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" alt="Redevelopment">
+      <img class="img-accent" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Modern Building">
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="section" style="background:var(--off-white)">
+    <div class="eyebrow reveal">How It Works</div>
+    <h2 class="section-title reveal d1">Our Transparent <em>Redevelopment Process</em></h2>
+    <div class="process-steps">
+      <div class="step reveal d1"><div class="step-num">01</div><div class="step-title">Initial Meeting</div><p class="step-desc">Free consultation with society committee to understand needs and expectations.</p></div>
+      <div class="step reveal d2"><div class="step-num">02</div><div class="step-title">Feasibility Study</div><p class="step-desc">Technical and financial analysis to outline the best redevelopment plan.</p></div>
+      <div class="step reveal d3"><div class="step-num">03</div><div class="step-title">Agreement & Approvals</div><p class="step-desc">Legal documentation, RERA registration, and municipal approvals handled by us.</p></div>
+      <div class="step reveal d4"><div class="step-num">04</div><div class="step-title">Construction</div><p class="step-desc">Premium construction with regular resident updates and quality checks.</p></div>
+      <div class="step reveal" style="transition-delay:0.5s"><div class="step-num">05</div><div class="step-title">Possession</div><p class="step-desc">On-time possession with upgraded homes and enhanced amenities for all.</p></div>
+    </div>
+  </div>
+
+  <!-- BENEFITS -->
+  <div class="section">
+    <div class="eyebrow reveal">Benefits</div>
+    <h2 class="section-title reveal d1">What Your Society <em>Gains</em></h2>
+    <div class="benefit-list">
+      <div class="benefit-item reveal d1"><div class="benefit-icon">🏠</div><div><div class="benefit-title">Larger Carpet Area</div><p class="benefit-desc">Residents receive significantly larger homes — typically 25–40% more carpet area than existing flats.</p></div></div>
+      <div class="benefit-item reveal d2"><div class="benefit-icon">✨</div><div><div class="benefit-title">Modern Amenities</div><p class="benefit-desc">Club house, gym, landscaped gardens, covered parking, and smart security systems.</p></div></div>
+      <div class="benefit-item reveal d3"><div class="benefit-icon">🏗️</div><div><div class="benefit-title">Earthquake-Resistant Structure</div><p class="benefit-desc">New construction with latest IS codes ensuring structural safety for generations.</p></div></div>
+      <div class="benefit-item reveal d4"><div class="benefit-icon">💰</div><div><div class="benefit-title">Zero Cost to Members</div><p class="benefit-desc">Complete redevelopment at absolutely no cost to existing society members.</p></div></div>
+      <div class="benefit-item reveal d1"><div class="benefit-icon">🏨</div><div><div class="benefit-title">Transit Accommodation</div><p class="benefit-desc">Fully furnished transit accommodation or rent paid during construction period.</p></div></div>
+      <div class="benefit-item reveal d2"><div class="benefit-icon">📋</div><div><div class="benefit-title">Legal Transparency</div><p class="benefit-desc">Clear Development Agreement, RERA compliance, and society-friendly legal terms throughout.</p></div></div>
+    </div>
+  </div>
+
+  <!-- ENQUIRY FORM -->
+  <div class="section" style="background:var(--off-white);text-align:center">
+    <div class="eyebrow reveal" style="justify-content:center">Register</div>
+    <h2 class="section-title reveal d1" style="text-align:center">Is Your Society Ready for <em>Redevelopment?</em></h2>
+    <div class="society-form reveal d2">
+      <div class="form-grid">
+        <div class="field"><input type="text" placeholder=" " id="sname"><label for="sname">Society Name</label></div>
+        <div class="field"><input type="text" placeholder=" " id="sloc"><label for="sloc">Location / Area</label></div>
+        <div class="field"><input type="text" placeholder=" " id="cname"><label for="cname">Contact Person Name</label></div>
+        <div class="field"><input type="tel" placeholder=" " id="cphone"><label for="cphone">Mobile Number</label></div>
+        <div class="field form-full"><input type="text" placeholder=" " id="units"><label for="units">Number of Units / Flats</label></div>
+        <div class="field form-full"><textarea placeholder=" " id="msg"></textarea><label for="msg">Additional Notes</label></div>
+      </div>
+      <button class="btn btn-gold" style="margin-top:28px;width:100%" onclick="this.innerHTML='✓ Enquiry Submitted Successfully'"><span>Submit Enquiry</span></button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="contact.html">Get in Touch →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>

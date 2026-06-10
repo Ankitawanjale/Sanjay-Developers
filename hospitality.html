@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospitality | Pandit Javdekar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.hosp-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:50px}
+.hosp-feature-tile{position:relative;overflow:hidden;aspect-ratio:16/9;cursor:pointer}
+.hosp-feature-tile img{width:100%;height:100%;object-fit:cover;transition:transform 0.7s,opacity 0.4s}
+.hosp-feature-tile:hover img{transform:scale(1.08);opacity:0.75}
+.hosp-tile-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.8) 0%,transparent 60%)}
+.hosp-tile-info{position:absolute;bottom:0;left:0;right:0;padding:32px;transform:translateY(4px);transition:transform 0.35s}
+.hosp-feature-tile:hover .hosp-tile-info{transform:translateY(0)}
+.hosp-tile-title{font-family:'Cormorant Garamond',serif;font-size:26px;color:#fff;margin-bottom:6px}
+.hosp-tile-desc{font-size:12px;color:rgba(255,255,255,0.65);letter-spacing:1px}
+.amenity-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.amenity-card{padding:36px 28px;background:var(--white);border:1px solid var(--light-gray);text-align:center;transition:all 0.3s;position:relative;overflow:hidden}
+.amenity-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:transform 0.35s}
+.amenity-card:hover::after{transform:scaleX(1)}
+.amenity-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.amenity-emoji{font-size:36px;margin-bottom:14px}
+.amenity-name{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--dark);margin-bottom:8px}
+.amenity-desc{font-size:12px;color:var(--mid-gray);line-height:1.6}
+@media(max-width:900px){.hosp-feature-grid{grid-template-columns:1fr}.amenity-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.amenity-cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="page-loader">
+  <div class="loader-ring">
+    <svg class="spin" viewBox="0 0 88 88" width="88" height="88" fill="none"><circle cx="44" cy="44" r="40" stroke="#B8922A" stroke-width="0.6" stroke-dasharray="5 5"/><circle cx="44" cy="44" r="33" stroke="#B8922A" stroke-width="0.4" stroke-dasharray="3 8" opacity="0.5"/><polygon points="44,4 84,84 4,84" fill="none" stroke="#B8922A" stroke-width="0.5" opacity="0.3"/></svg>
+    <svg class="center" viewBox="0 0 38 38" width="38" height="38" fill="none"><path d="M19 3 L35 32 H3 Z" fill="#B8922A"/><path d="M19 10 L28 28 H10 Z" fill="white"/><rect x="15" y="22" width="8" height="8" fill="#B8922A" opacity="0.8"/></svg>
+  </div>
+  <p class="loader-name">PANDIT JAVDEKAR</p>
+  <p class="loader-sub">Hospitality</p>
+  <div class="loader-track"><div class="loader-fill"></div></div>
+</div>
+<nav id="navbar">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon"><svg viewBox="0 0 38 38" width="22" height="22" fill="none"><path d="M19 3 L35 32 H3 Z" fill="white"/><path d="M19 10 L28 28 H10 Z" fill="#B8922A"/><rect x="14" y="22" width="10" height="8" fill="white" opacity="0.9"/></svg></div>PANDIT JAVDEKAR</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="project.html">Projects</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="hospitality.html">Hospitality</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="project.html">Projects</a><a href="redevelopment.html">Redevelopment</a><a href="infrastructure.html">Infrastructure</a><a href="hospitality.html">Hospitality</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+
+<div class="page-wrap">
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-hero-eyebrow">Living Experience</div>
+      <h1 class="page-hero-title">Where Every Day Feels Like<br>a <em>Grand Stay</em></h1>
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="current">Hospitality</span></div>
+    </div>
+    <div class="right-badge"><a href="contact.html">Enquire Now</a><div class="badge-divider"></div><a href="project.html">Our Projects</a></div>
+  </div>
+
+  <!-- INTRO -->
+  <div class="section two-col">
+    <div class="reveal">
+      <div class="eyebrow">Our Hospitality Philosophy</div>
+      <h2 class="section-title">Residents Deserve <em>Hotel-Like</em> Living Every Day</h2>
+      <div class="gold-divider"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+      <p class="section-body">At Pandit Javdekar, hospitality isn't reserved for hotels. Every project is designed so residents experience warmth, luxury, and thoughtful service as a way of life. From the grand entrance lobby to manicured gardens, every touchpoint speaks of care.</p>
+      <p class="section-body" style="margin-top:14px;">Our concierge-inspired community management ensures clean, maintained, and vibrant common areas so residents feel proud of their home every single day.</p>
+    </div>
+    <div class="visual-stack reveal d2">
+      <img class="img-main" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80" alt="Hospitality">
+      <img class="img-accent" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="Lobby">
+    </div>
+  </div>
+
+  <!-- FEATURE TILES -->
+  <div class="section" style="background:var(--off-white);padding-bottom:0">
+    <div class="eyebrow reveal">Experiences</div>
+    <h2 class="section-title reveal d1">A Life of <em>Refined Comfort</em></h2>
+  </div>
+  <div class="hosp-feature-grid">
+    <div class="hosp-feature-tile reveal">
+      <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=900&q=80" alt="Clubhouse">
+      <div class="hosp-tile-overlay"></div>
+      <div class="hosp-tile-info"><div class="hosp-tile-title">Grand Clubhouse</div><div class="hosp-tile-desc">Elegant spaces for events, celebrations & community gatherings</div></div>
+    </div>
+    <div class="hosp-feature-tile reveal d1">
+      <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=900&q=80" alt="Rooftop">
+      <div class="hosp-tile-overlay"></div>
+      <div class="hosp-tile-info"><div class="hosp-tile-title">Rooftop Terrace</div><div class="hosp-tile-desc">Sky gardens and lounges with panoramic views of Pune</div></div>
+    </div>
+    <div class="hosp-feature-tile reveal d2">
+      <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=900&q=80" alt="Pool">
+      <div class="hosp-tile-overlay"></div>
+      <div class="hosp-tile-info"><div class="hosp-tile-title">Infinity Pool</div><div class="hosp-tile-desc">Resort-inspired pool areas for relaxation and leisure</div></div>
+    </div>
+    <div class="hosp-feature-tile reveal d3">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900&q=80" alt="Gym">
+      <div class="hosp-tile-overlay"></div>
+      <div class="hosp-tile-info"><div class="hosp-tile-title">World-Class Gym</div><div class="hosp-tile-desc">Fully equipped fitness centre with yoga and meditation rooms</div></div>
+    </div>
+  </div>
+
+  <!-- AMENITIES -->
+  <div class="section">
+    <div class="eyebrow reveal">Amenities</div>
+    <h2 class="section-title reveal d1">Everything You Need, <em>Right Where You Live</em></h2>
+    <div class="amenity-cards">
+      <div class="amenity-card reveal d1"><div class="amenity-emoji">🍽️</div><div class="amenity-name">Community Kitchen</div><p class="amenity-desc">Shared banquet-style kitchen for events and festive celebrations.</p></div>
+      <div class="amenity-card reveal d2"><div class="amenity-emoji">📚</div><div class="amenity-name">Library & Co-work</div><p class="amenity-desc">Quiet reading rooms and co-working spaces for residents.</p></div>
+      <div class="amenity-card reveal d3"><div class="amenity-emoji">🎮</div><div class="amenity-name">Indoor Games</div><p class="amenity-desc">Billiards, table tennis, carrom, and board game zones.</p></div>
+      <div class="amenity-card reveal d1"><div class="amenity-emoji">🌳</div><div class="amenity-name">Zen Garden</div><p class="amenity-desc">Tranquil landscaped gardens designed for daily walks and relaxation.</p></div>
+      <div class="amenity-card reveal d2"><div class="amenity-emoji">🧒</div><div class="amenity-name">Kids' Play Zone</div><p class="amenity-desc">Safe, themed play areas designed for toddlers to teenagers.</p></div>
+      <div class="amenity-card reveal d3"><div class="amenity-emoji">🚗</div><div class="amenity-name">Valet Parking</div><p class="amenity-desc">Covered, stacked, or conventional parking with EV charging.</p></div>
+    </div>
+  </div>
+
+  <div class="quote-band reveal">
+    <p class="quote-text">"When your home feels like a luxury resort, every evening becomes a retreat and every morning, a fresh beginning."</p>
+    <p class="quote-by">— Pandit Javdekar</p>
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand"><strong>PANDIT JAVDEKAR</strong><p>Crafting landmarks in the Marathi heartland since 1990.</p><div class="footer-socials"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">yt</a></div></div>
+      <div class="footer-col"><h4>Projects</h4><ul><li><a href="project.html">All Projects</a></li><li><a href="project.html">Westwind</a></li><li><a href="project.html">Grand Solis</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="redevelopment.html">Redevelopment</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+918698905828">+91 86989 05828</a></li><li><a href="mailto:info@panditjavdekar.com">info@panditjavdekar.com</a></li><li><a href="contact.html">Get in Touch →</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Pandit Javdekar. All Rights Reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Disclaimer</a></p></div>
+  </footer>
+</div>
+<a href="https://wa.me/919175158543" class="wa-float" target="_blank"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.098.544 4.068 1.494 5.779L0 24l6.45-1.471A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.836 0-3.569-.476-5.073-1.308L2 22l1.337-4.816A9.959 9.959 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="main.js"></script>
+</body>
+</html>
